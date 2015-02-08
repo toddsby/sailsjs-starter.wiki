@@ -20,8 +20,8 @@ Country Name (2 letter code) [AU]:US
 State or Province Name (full name) [Some-State]:California
 Locality Name (eg, city) []:Long Beach
 Organization Name (eg, company) [Internet Widgits Pty Ltd]:SoftwareDev, LLC
-Organizational Unit Name (eg, section) []:IT
-Common Name (eg, YOUR name) []:Firstname Lastname
+Organizational Unit Name (eg, department) []:IT
+Common Name (eg, FQDN) []:domain.com
 Email Address []:info@mydomain.com
 ```
 Acquire browser compatible development SSL cert for your domain from one of the following <sup>1</sup>
