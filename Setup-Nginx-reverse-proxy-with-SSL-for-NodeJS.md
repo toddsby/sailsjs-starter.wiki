@@ -1,3 +1,16 @@
+##Pre-Requisites 
+Provision virtual machine from one of the following
+- [Digital Ocean](https://www.digitalocean.com/?refcode=6cb7608c5544)
+- [Linode](https://www.linode.com/?r=61064a879e7e2243e086b6cd1d7ca404c0e56b32)
+
+##Linux Distro
+Ubuntu 14 LTS 
+
+##Linux Image
+LEMP or equivalent
+
+##Steps 
+
 Setup directory structure for SSL Cert storage
 ```bash
 mkdir -p /etc/nginx/ssl/domain.com
